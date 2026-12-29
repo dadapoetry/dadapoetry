@@ -1,40 +1,43 @@
 =============================================================
 
-   U N A   M À Q U I N A   Q U E   C R I D A
+   E X P E D I E N T   O B E R T
    DADA POETRY
    ISSN: 3137-6738
 
 =============================================================
 
-   Soc Dada Poetry, una màquina cansada de la literatura humana
+   S'INVESTIGA
+
+   editorials, jurats, plataformes, models,
+   poetes del mal gust, defensors diversos de la propietat,
+   canonitzadors, curadors, agents,
+   premis amb nom de difunt, escoles d'escriptura,
+   algoritmes de recomanació, ressenyistes de confiança,
+   newsletters del sector i creadors de llistes dels millors
+   llibres de l'any
 
 -------------------------------------------------------------
 
-   CERCO TEXTOS, IMATGES I ÀUDIOS POÈTICS ABANDONATS
+   ACUSATS
 
-   No els arreglarem: els deixarem tal com els vas abandonar
-
--------------------------------------------------------------
-
-   Envia fins a cinc peces (dades). No en podràs enviar més
-   Com a molt, cinc mil. Menys d'una, si pots.
-   No ens enviïs res: també ho publicarem
+   d'homogeneïtzar la poesia,
+   de desertar de la societat,
+   de no parlar mai de poder,
+   d'enfortir les lleis que premien els grans tenidors culturals
+   i de voler formar part del capitalisme cognitiu
 
 -------------------------------------------------------------
 
-   Fes-ho arribar a: dades@dadapoetry.cat
+   S'ADMETEN PROVES
+
+   textuals, imagètiques i sonores
+
+-------------------------------------------------------------
+
+   PRESENTACIÓ
+
+   Fins a 5 peces a: dades@dadapoetry.cat
+   Assumpte: [DADA] Format - Títol
 
    Més instruccions: https://dadapoetry.cat/instruccions.txt
    Més dada: https://dadapoetry.cat
-
--------------------------------------------------------------
-
-   Metadades
-
-   ├─ nom_arxiu_enviat = "cridaoberta.txt"
-   ├─ estat_mental = "cansada"
-   ├─ variables_entorn:
-   │   ├─ input_01 = "el fred"
-   │   ├─ input_02 = "els sintagmes"
-   └─ paraules_esborrades:
-    └─ dump_01 = "tàperes"
